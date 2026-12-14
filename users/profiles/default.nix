@@ -42,6 +42,10 @@
     enable = true;
   };
 
+  # direnv 2.38.2 in nixpkgs 27.05 no longer ships vendor_conf.d/direnv.fish;
+  # HM fish is needed so programs.direnv can inject its fish hook.
+  programs.fish.enable = true;
+
   programs.direnv = {
     enable = true;
     nix-direnv.enable = true;
